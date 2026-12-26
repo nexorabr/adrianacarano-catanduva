@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Adriana Carano Presentes · Catanduva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--v:#0b3a32;--vd:#072620;--vm:#14574b;--r:#e8a5b6;--rf:#a83a62;--c:#f8f1ea;--t:#1d2a27}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Jost,system-ui,sans-serif;color:var(--t);background:var(--c);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Italiana,serif;font-weight:400;line-height:1.08}
+.w{width:min(1140px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.dark{background:var(--v);color:#f4ece4}
+.eyebrow{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--rf);margin-bottom:14px}
+.dark .eyebrow{color:var(--r)}
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:18px}
+.btn{display:inline-block;padding:15px 28px;background:var(--r);color:var(--vd);font-weight:600;text-decoration:none;border-radius:2px;letter-spacing:.04em}
+.btn.o{background:transparent;border:1px solid var(--r);color:var(--r)}
+/* topo */
+.top{background:var(--v);color:#f4ece4;padding:0}
+.top .pic{position:relative}
+.top .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.top .tx{padding:40px 0 64px}
+.mono{width:72px;color:var(--r);margin-bottom:18px}
+.top h1{font-size:clamp(44px,12vw,92px);margin-bottom:16px}
+.top h1 em{font-style:normal;color:var(--r)}
+.top p{max-width:34em;margin-bottom:26px;color:#e6dcd2}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,860px);align-items:stretch}.top .tx{grid-column:1;grid-row:1;align-self:center;padding:60px 0 60px max(20px,calc((100vw - 1140px)/2))}.top .pic{grid-column:2;grid-row:1}.top .pic img{height:100%;aspect-ratio:auto}}
+.faixa{background:var(--r);color:var(--vd);padding:22px 0;text-align:center;font-weight:500}
+.faixa b{font-family:Italiana,serif;font-size:34px;font-weight:400;margin-right:10px;vertical-align:-3px}
+/* vitrine */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff;border-top:3px solid var(--vm);display:flex;flex-direction:column;min-width:0}
+.card .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:26px;color:var(--v)}
+.card p{font-size:15px;line-height:1.45;color:#44524e}
+.ped{margin-top:auto;text-align:center;padding:12px 10px;border:1px solid var(--v);color:var(--v);font-weight:600;text-decoration:none;font-size:15px}
+.card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.card:last-child:nth-child(odd) .pic img{height:100%;aspect-ratio:auto}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card:last-child:nth-child(odd){grid-column:auto;display:flex}.card:last-child:nth-child(odd) .pic img{height:auto;aspect-ratio:4/5}}
+/* loja */
+.loja{display:grid;gap:28px}
+.loja img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.loja .mono{width:60px}
+.loja p{color:#e6dcd2;margin-bottom:14px}
+@media(min-width:900px){.loja{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:56px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.g img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.g0,.g5{grid-column:1/-1}.g0 img,.g5 img{aspect-ratio:16/9}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.g0,.g5{grid-column:span 2}}
+/* depoimentos */
+.dep{background:var(--rf);color:#fff}
+.dep .eyebrow{color:#fde3ea}
+.deps{display:grid;gap:16px}
+blockquote{border-left:2px solid #fde3ea;padding:6px 0 6px 20px}
+blockquote p{font-size:19px;line-height:1.5;margin-bottom:10px}
+blockquote footer{font-size:14px;letter-spacing:.06em;color:#fde3ea}
+@media(min-width:900px){.deps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}}
+/* pedido */
+.ped-box{background:#fff;padding:28px 22px;border:1px solid #e3d6cb}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:Italiana,serif;font-size:28px;margin-bottom:12px;color:var(--v)}
+fieldset label{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #cdbfb2;background:var(--c)}
+fieldset label:has(:checked){background:var(--v);color:#fff;border-color:var(--v)}
+fieldset label:has(:focus-visible){outline:3px solid var(--rf);outline-offset:2px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--r)}
+input[type=text]{width:100%;padding:13px;border:1px solid #cdbfb2;font:inherit;margin:6px 0 16px;background:#fff}
+[data-msg]{background:var(--c);padding:14px;margin-bottom:18px;font-size:15px;border-left:3px solid var(--r)}
+.env{display:block;text-align:center;background:var(--v);color:#fff;padding:16px;text-decoration:none;font-weight:600}
+.cols{display:grid;gap:32px}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:64px;align-items:start}}
+/* duvidas */
+details{border-bottom:1px solid #d9cbbd}
+summary{display:flex;justify-content:space-between;align-items:center;padding:20px 0;cursor:pointer;font-weight:500;font-size:18px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{padding:0 0 20px;color:#44524e}
+/* horario */
+.hor{display:grid;gap:32px}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #2d6a5e}
+.hor li span:last-child{color:var(--r)}
+.hor address{font-style:normal;font-size:20px;margin-bottom:20px;color:#f4ece4}
+@media(min-width:900px){.hor{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer.rod{background:var(--vd);color:#b9c9c4;text-align:center;padding:36px 20px 40px;font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;text-align:center;background:var(--r);color:var(--vd);font-weight:600;padding:15px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+@media(min-width:900px){.fix{display:none}}
+@media(max-width:899px){footer.rod{padding-bottom:100px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="top">
+ <div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada verde-escura da loja com o monograma AC" width="1192" height="768"></div>
+ <div class="tx w">
+  <div data-abre="0"><svg class="mono" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8 92 L44 8 L80 92"/><path d="M22 60 H66"/><path d="M52 8 L72 8"/><path d="M112 22 C70 -8 40 50 70 82 C86 98 104 90 114 76"/></svg></div>
+  <h1 data-abre="1">Adriana <em>Carano</em> Presentes</h1>
+  <p data-abre="2">Perfumes, kits de perfumaria, bolsas, brinquedos e cestas em Catanduva. Escolha pelo site e peça direto no WhatsApp.</p>
+  <div class="row" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="faixa"><div class="w"><b>5,0</b> nota no Google, 66 avaliações</div></div>
+<section id="vitrine"><div class="w">
+ <p class="eyebrow">Vitrine</p><h2>Escolha o presente</h2>
+ <p style="margin-bottom:32px;max-width:36em">Toque em pedir e a conversa já abre no WhatsApp com a mensagem pronta. Preço e o que tem hoje, a loja responde por lá.</p>
+ <div class="grid"><article class="card" data-entra="sobe"><div class="pic" ><img src="img/perfume.jpg" alt="Perfumes" loading="lazy"></div><div class="cb"><h3>Perfumes</h3><p>Frasco claro com faixa de metal, fotografado sobre neve e céu azul.</p><a data-btn class="ped" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20perfumes.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/kit-todo.jpg" alt="Kits de perfumaria" loading="lazy"></div><div class="cb"><h3>Kits de perfumaria</h3><p>Frascos e caixas em rosa com flores e folhagem, prontos para presentear.</p><a data-btn class="ped" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20kits%20de%20perfumaria.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/bolsa-estrelas.jpg" alt="Bolsas de praia" loading="lazy"></div><div class="cb"><h3>Bolsas de praia</h3><p>Trama natural com alças de corda e estampa de estrelas-do-mar.</p><a data-btn class="ped" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20bolsas%20de%20praia.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/bolsa-conchas.jpg" alt="Bolsas com conchas" loading="lazy"></div><div class="cb"><h3>Bolsas com conchas</h3><p>Estampa de conchas e estrelas-do-mar em tons de amarelo e azul.</p><a data-btn class="ped" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20bolsas%20com%20estampa%20de%20conchas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/boneca.jpg" alt="Brinquedos" loading="lazy"></div><div class="cb"><h3>Brinquedos</h3><p>Boneca de cabelo azul com vestido azul de pompons.</p><a data-btn class="ped" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20brinquedos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+<section class="dark"><div class="w loja">
+ <div data-entra="foto"><div class="pic"><img src="img/vitrine-loja.jpg" alt="Vitrine de vidro da loja" loading="lazy"></div></div>
+ <div><svg class="mono" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8 92 L44 8 L80 92"/><path d="M22 60 H66"/><path d="M52 8 L72 8"/><path d="M112 22 C70 -8 40 50 70 82 C86 98 104 90 114 76"/></svg><p class="eyebrow">A loja</p><h2>Rua São Paulo, 254, Higienópolis</h2>
+ <p>Fachada verde-escura com o monograma AC e vitrine de vidro, no Higienópolis, em Catanduva.</p>
+ <p data-palavras>Presente bom começa em conversa: conte para quem é, e a gente ajuda a escolher.</p>
+ <a data-btn class="btn" href="#pedido">Montar meu pedido</a></div>
+</div></section>
+<section><div class="w"><p class="eyebrow">Galeria</p><h2>Um pouco do que passa pela loja</h2>
+ <div class="gal"><figure class="g g0"><img src="img/letreiro.jpg" alt="Letreiro da Adriana Carano na fachada verde" loading="lazy"></figure><figure class="g g1"><img src="img/kit-frascos.jpg" alt="Kit de perfumaria rosa" loading="lazy"></figure><figure class="g g2"><img src="img/perfume-faixa.jpg" alt="Frasco de perfume com faixa de metal" loading="lazy"></figure><figure class="g g3"><img src="img/boneca-rosto.jpg" alt="Boneca de cabelo azul" loading="lazy"></figure><figure class="g g4"><img src="img/kit-caixas.jpg" alt="Caixas do kit de perfumaria" loading="lazy"></figure><figure class="g g5"><img src="img/bolsas.jpg" alt="Bolsas de praia azuis" loading="lazy"></figure></div></div></section>
+<section class="dep"><div class="w"><p class="eyebrow">Quem deu 5 estrelas</p><h2>O que dizem as clientes</h2><div class="deps"><blockquote data-entra="sobe"><p>Produtos excelentes e de qualidade, ambiente bonito e agradável, e um atendimento realmente diferenciado. Experiência muito positiva, recomendo!</p><footer>Lucas B. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>Foi na Pesquisa no Google que encontrei a Loja. Entrei em Contato com a Atendente que se dispôs a me enviar Fotos dos mais diversos Produtos para o Dia dos Pais. E foi pelo Atendimento Maravilhoso apesar das Correrias que fiz a Compra de um Presente que chamou Atenção do meu Coração! Com certeza, já sou Cliente. Muito Obrigada!!!</p><footer>Natália S. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>Não troco por nada! Muito atenciosa, detalhista e um amor de pessoa. Indico 100%</p><footer>Marcela F. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>Ótimo atendimento, muita variedade e bom gosto.</p><footer>Nanda M. · 5 estrelas no Google</footer></blockquote></div></div></section>
+<section id="pedido"><div class="w cols">
+ <div><p class="eyebrow">Monte o pedido</p><h2>Diga o que procura</h2><p>Marque o que interessa, escreva um detalhe se quiser e envie. A mensagem vai pronta para o WhatsApp da loja.</p></div>
+ <form class="ped-box" data-pedido="5517997811525" data-oi="Oi, Adriana Carano Presentes! Vim pelo site e quero" data-verbo="saber de" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="perfumes" checked>Perfumes</label>
+   <label><input type="checkbox" value="kits de perfumaria">Kits de perfumaria</label>
+   <label><input type="checkbox" value="bolsas de praia">Bolsas de praia</label>
+   <label><input type="checkbox" value="brinquedos">Brinquedos</label>
+   <label><input type="checkbox" value="cestas">Cestas</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quem é, para quando">
+  <p data-msg aria-live="polite">Oi, Adriana Carano Presentes! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="env" href="https://wa.me/5517997811525" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+<section style="background:#efe5da"><div class="w cols"><div><p class="eyebrow">Dúvidas</p><h2>Antes de pedir</h2></div><div>
+ <details><summary>Como faço o pedido?</summary><p>Escolha na vitrine ou monte o pedido acima. O site abre o WhatsApp da loja com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores são passados pela loja no WhatsApp, conforme o que você escolher.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h às 19h. Sábado, das 9h às 14h. Domingo fechado.</p></details>
+ <details><summary>Posso ir até a loja?</summary><p>Pode. Fica na Rua São Paulo, 254, Higienópolis, Catanduva.</p></details>
+ <details><summary>Vocês têm cestas?</summary><p>A loja trabalha com cestas. Peça pelo WhatsApp para saber o que está disponível agora.</p></details>
+</div></div></section>
+<section class="dark"><div class="w hor">
+ <div><p class="eyebrow">Horário</p><h2>Quando passar por lá</h2><ul>
+ <li><span>Segunda a sexta</span><span>8h às 19h</span></li><li><span>Sábado</span><span>9h às 14h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div>
+ <div><p class="eyebrow">Endereço</p><h2>Catanduva</h2><address>R. São Paulo, 254<br>Higienópolis, Catanduva - SP<br>15804-000</address>
+ <p style="margin-bottom:22px">WhatsApp: (17) 99781-1525</p>
+ <a data-btn class="btn" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></section>
+<footer class="rod">Adriana Carano Presentes · Catanduva - SP</footer>
+<a data-btn class="fix" id="fix" href="https://wa.me/5517997811525?text=Oi%2C%20Adriana%20Carano%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>600),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
